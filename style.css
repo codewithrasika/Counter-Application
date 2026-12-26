@@ -1,0 +1,86 @@
+
+/* 1. Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #e3f2fd, #e0f7fa);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+/* 3. Counter Container */
+.counter-container {
+    background-color: white;
+    width: 400px;
+    padding: 40px;
+
+    text-align: center;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* 4. Heading */
+h1 {
+    color: #34345f;
+    margin-bottom: 25px;
+}
+
+/* 5. Count Number */
+#count {
+    display: inline-block;
+    font-size: 65px;
+    font-weight: bold;
+    color: #34345f;
+
+    border: 2px solid #d6d9ed;
+    border-radius: 12px;
+
+    padding: 5px 35px;
+    margin-bottom: 25px;
+}
+
+/* 6. Buttons */
+button {
+    padding: 12px 15px;
+    margin: 4px;
+
+    border: none;
+    border-radius: 8px;
+
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+/* 7. Decrease Button */
+#decrement {
+    background-color: #dc3545;
+}
+
+/* 8. Reset Button */
+#reset {
+    background-color: #6c757d;
+}
+
+/* 9. Increment Button */
+#increment {
+    background-color: #198754;
+}
+
+/* 10. Hover Effect */
+button:hover {
+    opacity: 0.8;
+}
